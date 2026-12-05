@@ -1,4 +1,5 @@
 # 🏥 Hospital Service Performance Dashboard
+<img width="1598" height="780" alt="image" src="https://github.com/user-attachments/assets/4910fed4-8716-46e7-8403-e4e7d2184064" />
 
 An interactive web dashboard built with **Python, Dash and Plotly** that analyses hospital patient visits: waiting time, consultation time, service cost and patient satisfaction across departments.
 
